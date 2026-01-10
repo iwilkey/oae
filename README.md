@@ -18,7 +18,7 @@ It was initially created and implemented by Ian Wesley Wilkey.
 
 The complete open-source source code for The Open ASCII Engine is maintained in a separate repository:
 
-➡ **Source Repository:**  
+**Source Repository:**  
 COMING SOON
 
 Please direct all development-related discussions, issues, and contributions there.
@@ -29,7 +29,7 @@ Please direct all development-related discussions, issues, and contributions the
 
 The production web application hosted from this repository is available at:
 
-➡ **https://iwilkey.github.io/oae/**
+**https://iwilkey.github.io/oae/**
 
 ---
 
